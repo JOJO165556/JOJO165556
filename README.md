@@ -1,77 +1,77 @@
 ## Hi there 👋
 
-# ⚡ <samp>I'm JoJo | Aspirant Ingénieur Logiciel</samp>
+# ⚡ <samp>I'm JoJo | Développeur Backend</samp>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:0D47A1&height=200&section=header&text=Backend%20Future%20Engineer%20%7C%20System%20Architect&fontSize=35&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:009688,100:0D47A1&height=200&section=header&text=Backend%20Developer%20%7C%20Aspiring%20System%20Architect&fontSize=30&fontColor=ffffff" alt="Backend Developer" width="100%"/>
 </p>
 
 ---
 
 ## 🧠 À propos
-🎓 **Étudiant en 2ème année @ IAI-Togo** | Focus sur l'architecture système, les API robustes et l'automatisation.
+🎓 **Étudiant en L3 GLSI @ IAI-Togo** | 💼 **Développeur web junior @ Kauza**
 
----
+🎯 Objectif : architecte système (SRE, system design)
 
-## 🛠️ Stack Technologique Complet
+📜 **Certifications :** OCI Foundations Associate · Neo4j Certified Professional · Fortinet NSE 1 Certified in Cybersecurity
+
+🏅 **Badges de formation :** AWS Cloud Quest: Cloud Practitioner · CCNA: Introduction to Networks · Python Essentials 1 & 2 · [et d'autres sur Credly](https://www.credly.com/users/josue-hounkpati)
+
+🌱 **En apprentissage :** SRE, system design
+
+## 📁 Projets à découvrir
+
+| Projet | En bref |
+| --- | --- |
+| [deedbook](https://github.com/JOJO165556/deedbook) | Audit PostgreSQL qui rend toute altération détectable |
+| [DistribPlus](https://github.com/JOJO165556/DistribPlus) | Plateforme décisionnelle : Python, PostgreSQL, dbt |
+| [CryptoTracker Lab](https://github.com/JOJO165556/cryptotracker-lab) | Laboratoire d'architecture logicielle et de styles d'API |
+
+**Ma progression Django :** [1](https://github.com/JOJO165556/dj_serial_projects_1_blog) → [2](https://github.com/JOJO165556/dj_serial_projects_2_gestion_taches) → [3](https://github.com/JOJO165556/dj_serial_projects_3_auth_project) → [4](https://github.com/JOJO165556/dj_serial_projects_4_ecommerce_project) → [5](https://github.com/JOJO165556/dj_serial_projects_5_auth_system) → [6](https://github.com/JOJO165556/dj_serial_projects_6_recruitment_api) → [7](https://github.com/JOJO165556/dj_serial_projects_7_tracking_api)
+
+## 🧰 Stack Technologique Complet
 
 ### 💻 CORE LANGUAGES
-<a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" width="50"/></a>
-<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=py" width="50"/></a>
-<a href="https://dart.dev"><img src="https://skillicons.dev/icons?i=dart" width="50"/></a>
-<a href="https://www.typescriptlang.org"><img src="https://skillicons.dev/icons?i=ts" width="50"/></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" width="50"/></a>
+<p><img src="./assets/c.svg" width="50" alt="C" title="C"/> <img src="./assets/py.svg" width="50" alt="Python" title="Python"/> <img src="./assets/java.svg" width="50" alt="Java" title="Java"/> <img src="./assets/dart.svg" width="50" alt="Dart" title="Dart"/> <img src="./assets/ts.svg" width="50" alt="TypeScript" title="TypeScript"/> <img src="./assets/js.svg" width="50" alt="JavaScript" title="JavaScript"/></p>
 
 ### 📱 FRONTEND & MOBILE
-<a href="https://flutter.dev"><img src="https://skillicons.dev/icons?i=flutter" width="50"/></a>
-<a href="https://react.dev"><img src="https://skillicons.dev/icons?i=react" width="50"/></a>
-<a href="https://vuejs.org"><img src="https://skillicons.dev/icons?i=vue" width="50"/></a>
+<p><img src="./assets/flutter.svg" width="50" alt="Flutter" title="Flutter"/> <img src="./assets/react.svg" width="50" alt="React" title="React"/> <img src="./assets/nextjs.svg" width="50" alt="Next.js" title="Next.js"/> <img src="./assets/vue.svg" width="50" alt="Vue" title="Vue"/> <img src="./assets/tailwind.svg" width="50" alt="Tailwind CSS" title="Tailwind CSS"/></p>
 
 ### ⚙️ BACKEND FRAMEWORKS
-<a href="https://fastapi.tiangolo.com"><img src="https://skillicons.dev/icons?i=fastapi" width="50"/></a>
-<a href="https://www.djangoproject.com"><img src="https://skillicons.dev/icons?i=django" width="50"/></a>
-<a href="https://nestjs.com"><img src="https://skillicons.dev/icons?i=nestjs" width="50"/></a>
-<a href="https://nodejs.org"><img src="https://skillicons.dev/icons?i=nodejs" width="50"/></a>
-<a href="https://expressjs.com"><img src="https://skillicons.dev/icons?i=express" width="50"/></a>
+<p><img src="./assets/fastapi.svg" width="50" alt="FastAPI" title="FastAPI"/> <img src="./assets/django.svg" width="50" alt="Django" title="Django"/> <img src="./assets/nestjs.svg" width="50" alt="NestJS" title="NestJS"/> <img src="./assets/spring.svg" width="50" alt="Spring Boot" title="Spring Boot"/> <img src="./assets/nodejs.svg" width="50" alt="Node.js" title="Node.js"/> <img src="./assets/express.svg" width="50" alt="Express" title="Express"/></p>
 
 ### 🗄️ DATABASE & PERSISTENCE
-<a href="https://www.postgresql.org"><img src="https://skillicons.dev/icons?i=postgres" width="50"/></a>
-<a href="https://www.mysql.com"><img src="https://skillicons.dev/icons?i=mysql" width="50"/></a>
-<a href="https://www.sqlite.org"><img src="https://skillicons.dev/icons?i=sqlite" width="50"/></a>
-<a href="https://www.mongodb.com"><img src="https://skillicons.dev/icons?i=mongodb" width="50"/></a>
-<a href="https://redis.io"><img src="https://skillicons.dev/icons?i=redis" width="50"/></a>
-<a href="https://supabase.com"><img src="https://skillicons.dev/icons?i=supabase" width="50"/></a>
+<p><img src="./assets/postgres.svg" width="50" alt="PostgreSQL" title="PostgreSQL"/> <img src="./assets/mysql.svg" width="50" alt="MySQL" title="MySQL"/> <img src="./assets/sqlite.svg" width="50" alt="SQLite" title="SQLite"/> <img src="./assets/mongodb.svg" width="50" alt="MongoDB" title="MongoDB"/> <img src="./assets/neo4j.svg" width="50" alt="Neo4j" title="Neo4j"/> <img src="./assets/redis.svg" width="50" alt="Redis" title="Redis"/> <img src="./assets/supabase.svg" width="50" alt="Supabase" title="Supabase"/></p>
 
-### 🚀 DEPLOYMENT & CI/CD
-<a href="https://www.docker.com"><img src="https://skillicons.dev/icons?i=docker" width="50"/></a>
-<a href="https://git-scm.com"><img src="https://skillicons.dev/icons?i=git" width="50"/></a>
-<a href="https://github.com/features/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="50"/></a>
-<a href="https://www.linux.org"><img src="https://skillicons.dev/icons?i=linux" width="50"/></a>
-<a href="https://vercel.com"><img src="https://cdn.simpleicons.org/vercel/white" width="50"/></a>
-<a href="https://render.com"><img src="https://cdn.simpleicons.org/render/46E3B7" width="50"/></a>
-<a href="https://railway.app"><img src="https://cdn.simpleicons.org/railway/FFFFFF" width="50"/></a>
+### 🗃️ DATA
+<p><img src="./assets/dbt.svg" width="50" alt="dbt" title="dbt"/> <img src="./assets/duckdb.svg" width="50" alt="DuckDB" title="DuckDB"/> <img src="./assets/apachespark.svg" width="50" alt="PySpark" title="PySpark"/> <img src="./assets/prefect.svg" width="50" alt="Prefect" title="Prefect"/> <img src="./assets/metabase.svg" width="50" alt="Metabase" title="Metabase"/></p>
 
-### 🛠️ TOOLS & IDE
-<a href="https://code.visualstudio.com"><img src="https://skillicons.dev/icons?i=vscode" width="50"/></a>
-<a href="https://www.jetbrains.com/pycharm/"><img src="https://skillicons.dev/icons?i=pycharm" width="50"/></a>
-<a href="https://developer.android.com/studio"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" width="50"/></a>
-<a href="https://swagger.io"><img src="https://cdn.simpleicons.org/swagger/85EA2D" width="50"/></a>
-<a href="https://docs.celeryq.dev"><img src="https://cdn.simpleicons.org/celery/337D38" width="50"/></a>
+### ☁️ DEPLOYMENT & CI/CD
+<p><img src="./assets/docker.svg" width="50" alt="Docker" title="Docker"/> <img src="./assets/git.svg" width="50" alt="Git" title="Git"/> <img src="./assets/githubactions.svg" width="50" alt="GitHub Actions" title="GitHub Actions"/> <img src="./assets/linux.svg" width="50" alt="Linux" title="Linux"/> <img src="./assets/nginx.svg" width="50" alt="Nginx" title="Nginx"/> <img src="./assets/vercel.svg" width="50" alt="Vercel" title="Vercel"/> <img src="./assets/render.svg" width="50" alt="Render" title="Render"/> <img src="./assets/sentry.svg" width="50" alt="Sentry" title="Sentry"/></p>
+
+### 🔐 SÉCURITÉ & QUALITÉ
+<p><img src="./assets/trivy.svg" width="50" alt="Trivy" title="Trivy"/> <img src="./assets/gitleaks.svg" width="50" alt="Gitleaks" title="Gitleaks"/> <img src="./assets/ruff.svg" width="50" alt="Ruff" title="Ruff"/> <img src="./assets/pytest.svg" width="50" alt="pytest" title="pytest"/> <img src="./assets/sonarqube.svg" width="50" alt="SonarQube" title="SonarQube"/> <img src="./assets/sourcery.svg" width="50" alt="Sourcery" title="Sourcery"/></p>
+
+### 🖥️ TOOLS & IDE
+<p><img src="./assets/vscode.svg" width="50" alt="VS Code" title="VS Code"/> <img src="./assets/pycharm.svg" width="50" alt="PyCharm" title="PyCharm"/> <img src="./assets/androidstudio.svg" width="50" alt="Android Studio" title="Android Studio"/> <img src="./assets/swagger.svg" width="50" alt="Swagger" title="Swagger"/> <img src="./assets/celery.svg" width="50" alt="Celery" title="Celery"/></p>
 
 ---
 
-## 📊 Statistiques
+## 📈 Statistiques
+
+<!-- Chiffres clés et régularité. -->
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JOJO165556&theme=tokyonight" height="180" alt="Statistiques GitHub"/>
+  <img src="https://streak-stats.demolab.com?user=JOJO165556&theme=tokyonight" height="180" alt="Série de contributions"/>
+</p>
+
+<!-- Calendrier isométrique et langages, générés par .github/workflows/metrics.yml. -->
+<p align="center">
+  <img src="./github-metrics.svg" alt="Calendrier des contributions et langages"/>
+</p>
 
 <p align="center">
-  <a href="https://github.com/JOJO165556">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=JOJO165556&theme=tokyonight" height="150" alt="Stats de JoJo"/>
-  </a>
-  <a href="https://github.com/JOJO165556">
-    <img src="https://streak-stats.demolab.com?user=JOJO165556&theme=tokyonight" height="150" alt="Streak de JoJo"/>
-  </a>
-  <a href="https://github.com/JOJO165556?tab=repositories">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=JOJO165556&theme=tokyonight" height="150" alt="Langages de JoJo"/>
-  </a>
+  <img src="https://raw.githubusercontent.com/JOJO165556/JOJO165556/output/github-contribution-grid-snake.svg" alt="Animation des contributions"/>
 </p>
 
 ---
@@ -79,13 +79,7 @@
 ## 🔗 Me joindre
 
 <p align="center">
-  <a href="https://linkedin.com/in/josue-hounkpati"><img src="https://skillicons.dev/icons?i=linkedin" width="50" /></a>
-  <a href="https://discord.com/users/jojodelad"><img src="https://skillicons.dev/icons?i=discord" width="50" /></a>
-  <a href="mailto:hounkaptijosue2020@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="50" /></a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/JOJO165556/JOJO165556/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+  <a href="https://linkedin.com/in/josue-hounkpati"><img src="./assets/linkedin.svg" width="50" alt="LinkedIn"/></a>
+  <a href="https://discord.com/users/jojodelad"><img src="./assets/discord.svg" width="50" alt="Discord"/></a>
+  <a href="mailto:hounkpatijosue2020@gmail.com"><img src="./assets/gmail.svg" width="50" alt="E-mail"/></a>
 </p>
